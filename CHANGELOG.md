@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-manuell-subprocess.
 
+## 1.2.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([39df4](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-subprocess/commit/39df418d0b49b9d) Lars Persson)  
+
 ## 1.2.0 (2026-11-27)
 
 ### Features
