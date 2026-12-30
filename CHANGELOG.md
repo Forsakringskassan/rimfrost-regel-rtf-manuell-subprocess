@@ -2,6 +2,16 @@
 
 Changelog of rimfrost-regel-rtf-manuell-subprocess.
 
+## 1.3.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([73d2e](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-subprocess/commit/73d2ede0ff7df18) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([44ca1](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-subprocess/commit/44ca15e6fa4815d) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([8319a](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-subprocess/commit/8319a8139e1a5f1) renovate[bot])  
 ## 1.2.1 (2026-12-04)
 
 ### Bug Fixes
