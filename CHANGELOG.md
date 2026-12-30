@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-manuell-subprocess.
 
+## 1.3.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-process to 2.3.0 ([25e9d](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-subprocess/commit/25e9da9553c2cd6) Ulf Slunga)  
+
 ## 1.3.0 (2026-12-29)
 
 ### Features
